@@ -1,14 +1,13 @@
 {
-  "version": "1.1.7",
-  "url": "https://raw.githubusercontent.com/alshambw97-glitch/tikboost948503-45/main/TIK_BOOST_Update_v1.1.7.tbupd",
-  "exe_version": "1.1.7",
-  "exe_url": "https://pixeldrain.com/api/file/AHyLLTE8",
+  "version": "1.1.8",
+  "url": "https://raw.githubusercontent.com/alshambw97-glitch/tikboost948503-45/main/TIK_BOOST_Update_v1.1.8.tbupd",
+  "exe_version": "1.1.8",
   "notes_ar": [
-    "تم رفع الجودة وتحسينها بشكل كبير جداً، ونعتذر عن التأخير في المعالجة.",
-    "إضافة تقنيات Real-ESRGAN و RIFE ورفع معدل الإطارات (FPS) بشكل احترافي ومميز لتحسين جودة الصورة."
+    "إضافة أسهم للتنقل بين أجزاء الصفحة وحل مشكلة طول الصفحة.",
+    "توفير تسهيلات عامة لتحسين تجربة المستخدم وتسهيل التنقل داخل البرنامج."
   ],
   "notes_en": [
-    "The quality has been significantly enhanced. We apologize for the processing delay.",
-    "Integration of **Real-ESRGAN and RIFE** technologies to enhance image quality and increase the frame rate (FPS) with outstanding, professional results."
+    "Add navigation arrows to improve page navigation and resolve the long-page scrolling issue",
+    "Providing general features to improve the user experience and facilitate navigation within the program"
   ]
 }
