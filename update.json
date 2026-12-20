@@ -1,13 +1,18 @@
 {
-  "version": "1.1.7",
-  "url": "https://raw.githubusercontent.com/alshambw97-glitch/tikboost948503-45/main/TIK_BOOST_Update_v1.1.7.tbupd",
-  "exe_version": "1.1.7",
+  "version": "1.2.1",
+  "setup_url": "https://github.com/alshambw97-glitch/tikboost948503-45/releases/download/v1.1.6/SETUP_TIK_BOOST_1.2.1.exe",
+  "sha256": "8423d859b0d6383bd425ec68e11db080d79b26fcf2ddf96042b60c289cc5a6d3",
   "notes_ar": [
-    "إضافة أسهم للتنقل بين أجزاء الصفحة وحل مشكلة طول الصفحة.",
-    "توفير تسهيلات عامة لتحسين تجربة المستخدم وتسهيل التنقل داخل البرنامج."
+    "تعديل طريقه الجوده بشكل مميز",
+    "سرعه في فتح التطبيق",
+    "فهم مقاطعك ب AI",
+    "اضافه سطوع مميز يمديك تعدل عليه"
   ],
   "notes_en": [
-    "Add navigation arrows to improve page navigation and resolve the long-page scrolling issue",
-    "Providing general features to improve the user experience and facilitate navigation within the program"
-  ]
+    "Refining the quality approach in a distinctive way",
+    "Fast app launch",
+    "Understanding your clips with AI",
+    "Adds a distinctive brightness that you can adjust."
+  ],
+  "uninstall_first": true
 }
